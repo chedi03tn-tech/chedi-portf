@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Shadi - Multi-skilled creative professional specializing in graphic design, programming, and video editing. Explore my portfolio of innovative projects.">
+    <title>Shadi - Designer • Programmer • Video Editor</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="logo">Chedi chetoui</a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-btn" id="mobile-menu-btn">
+                <span>☰</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <canvas id="hero-canvas"></canvas>
+        <div class="hero-content">
+            <h1 class="glitch" data-text="Hi, I'm Chedi">Hi, I'm Chedi</h1>
+            <p class="animated-text">Designer • Programmer • Video Editor</p>
+            <a href="#portfolio" class="cta-button">View My Work</a>
+        </div>
+        <div class="scroll-indicator"></div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="about-content">
+            <h2>About Me</h2>
+
+            <div class="profile-section">
+                <img src="images/profile-photo.jpg" alt="Chedi" class="profile-img">
+                <div class="bio-text">
+                    <p class="bio">I'm a multi-disciplinary creative professional who thrives at the intersection of
+                        design, code, and video. With over 5 years of experience, I transform ideas into stunning visual
+                        experiences that captivate and inspire.</p>
+                    <p class="bio">My unique blend of skills allows me to approach projects holistically from conceptual
+                        design to technical implementation and cinematic presentation.</p>
+                </div>
+            </div>
+
+            <!-- Timeline -->
+            <div class="timeline">
+                <div class="timeline-item" data-year="2016">
+                    <div class="timeline-year">2016</div>
+                    <div class="timeline-content">
+                        <h3>Started Creative Journey</h3>
+                        <p>Began exploring graphic design and developed a passion for creating visual identities.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-year="2021">
+                    <div class="timeline-year">2021</div>
+                    <div class="timeline-content">
+                        <h3>Learned Programming</h3>
+                        <p>Mastered web development technologies including HTML, CSS, JavaScript, and modern frameworks.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-year="2022">
+                    <div class="timeline-year">2022</div>
+                    <div class="timeline-content">
+                        <h3>Video Editing Expertise</h3>
+                        <p>Expanded skills into video production, motion graphics, and cinematic storytelling.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-year="2024">
+                    <div class="timeline-year">2024</div>
+                    <div class="timeline-content">
+                        <h3>Full-Stack Creative</h3>
+                        <p>Now working on integrated projects combining design, development, and video production.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Skills -->
+            <div class="skills-grid">
+                <div class="skill-circle" data-percent="95">
+                    <svg viewBox="0 0 160 160">
+                        <defs>
+                            <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#6B2EE8;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#00D9FF;stop-opacity:1" />
+                            </linearGradient>
+                        </defs>
+                        <circle class="circle-bg" cx="80" cy="80" r="70"></circle>
+                        <circle class="circle-progress" cx="80" cy="80" r="70"></circle>
+                    </svg>
+                    <span class="skill-percent">95%</span>
+                    <span class="skill-name">Graphic Design</span>
+                </div>
+
+                <div class="skill-circle" data-percent="90">
+                    <svg viewBox="0 0 160 160">
+                        <circle class="circle-bg" cx="80" cy="80" r="70"></circle>
+                        <circle class="circle-progress" cx="80" cy="80" r="70"></circle>
+                    </svg>
+                    <span class="skill-percent">90%</span>
+                    <span class="skill-name">Programming</span>
+                </div>
+
+                <div class="skill-circle" data-percent="92">
+                    <svg viewBox="0 0 160 160">
+                        <circle class="circle-bg" cx="80" cy="80" r="70"></circle>
+                        <circle class="circle-progress" cx="80" cy="80" r="70"></circle>
+                    </svg>
+                    <span class="skill-percent">92%</span>
+                    <span class="skill-name">Video Editing</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio">
+        <div class="section-header">
+            <h2>Featured Projects</h2>
+            <p>A selection of my recent work across design, code, and video</p>
+        </div>
+
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="design">Design</button>
+            <button class="filter-btn" data-filter="code">Code</button>
+            <button class="filter-btn" data-filter="video">Video</button>
+        </div>
+
+        <div class="projects-grid">
+            <!-- Design Project 1 -->
+            <div class="project-card" data-category="design" data-id="1">
+                <img src="images/Untitled image file.png" alt="Modern Tunisian Heritage Design">
+                <div class="project-overlay">
+                    <h3>Tunisian Heritage</h3>
+                    <p>Modern apparel design with Arabic calligraphy</p>
+                </div>
+            </div>
+
+            <!-- Code Project 1 -->
+            <div class="project-card" data-category="code" data-id="2">
+                <img src="images/ecommerce-platform.png" alt="E-Commerce Platform">
+                <div class="project-overlay">
+                    <h3>E-Commerce Platform</h3>
+                    <p>Full-stack web application with React</p>
+                </div>
+            </div>
+
+            <!-- Video Project 1 -->
+            <div class="project-card" data-category="video" data-id="3">
+                <img src="images/video-editing-setup.png" alt="Professional Video Editing Workstation">
+                <div class="project-overlay">
+                    <h3>Product Launch Video</h3>
+                    <p>Cinematic promotional content</p>
+                </div>
+            </div>
+
+            <!-- Design Project 2 -->
+            <div class="project-card" data-category="design" data-id="4">
+                <img src="images/generated_image_685e75aa-e2c5-4654-8ecd-ed21bd4b8875.png"
+                    alt="Eid Al-Adha 2026 Design">
+                <div class="project-overlay">
+                    <h3>Eid Al-Adha 2026</h3>
+                    <p>Festive design for Eid celebration</p>
+                </div>
+            </div>
+
+
+
+            <!-- Design Project 4 -->
+            <div class="project-card" data-category="design" data-id="8">
+                <img src="images/generated_image_b8f28b39-f698-47c7-bbdc-e39ce10fd11d.png" alt="Ramadan 2026 Design">
+                <div class="project-overlay">
+                    <h3>Ramadan 2026</h3>
+                    <p>Spiritual design with traditional lantern</p>
+                </div>
+            </div>
+
+            <!-- Design Project 5 -->
+            <div class="project-card" data-category="design" data-id="9">
+                <img src="images/chedi-brand-identity.png" alt="Chedi Chetoui Brand Identity">
+                <div class="project-overlay">
+                    <h3>Personal Brand Identity</h3>
+                    <p>Professional brand design with logo applications</p>
+                </div>
+            </div>
+
+            <!-- Code Project 2 -->
+            <div class="project-card" data-category="code" data-id="5">
+                <img src="images/shakespeare-coffee.png" alt="Shakespeare Coffee Website">
+                <div class="project-overlay">
+                    <h3>Shakespeare Coffee</h3>
+                    <p>Theatrical cafe website with immersive design</p>
+                </div>
+            </div>
+
+            <!-- Video Project 2 -->
+            <div class="project-card" data-category="video" data-id="6">
+                <img src="images/motion-graphics-setup.png" alt="Motion Graphics and VFX Workstation">
+                <div class="project-overlay">
+                    <h3>Animated Explainer</h3>
+                    <p>Educational content with motion design</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal -->
+    <div class="modal" id="project-modal">
+        <div class="modal-content">
+            <button class="close-modal" id="close-modal">×</button>
+            <div class="modal-body" id="modal-body">
+                <!-- Content loaded dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Services Section -->
+    <section id="services">
+        <h2>What I Do</h2>
+        <div class="services-grid">
+
+            <!-- Graphic Design -->
+            <div class="service-card">
+                <div class="icon-wrapper">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                        <path d="M12 2L2 7v10c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V7l-10-5z" />
+                    </svg>
+                </div>
+                <h3>Graphic Design</h3>
+                <p>Creating stunning visual identities that capture your brand's essence and resonate with your
+                    audience.</p>
+                <ul class="service-list">
+                    <li>Brand Identity & Logos</li>
+                    <li>UI/UX Design</li>
+                    <li>Print & Digital Graphics</li>
+                    <li>Motion Graphics</li>
+                </ul>
+            </div>
+
+            <!-- Programming -->
+            <div class="service-card">
+                <div class="icon-wrapper">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                        <path
+                            d="M9.4 16.6L4.8 12l4.6-4.6L8 6l-6 6 6 6 1.4-1.4zm5.2 0l4.6-4.6-4.6-4.6L16 6l6 6-6 6-1.4-1.4z" />
+                    </svg>
+                </div>
+                <h3>Programming</h3>
+                <p>Building robust, scalable applications with modern technologies and best practices.</p>
+                <ul class="service-list">
+                    <li>Web Development</li>
+                    <li>Full-Stack Applications</li>
+                    <li>API Development</li>
+                    <li>Interactive Experiences</li>
+                </ul>
+            </div>
+
+            <!-- Video Editing -->
+            <div class="service-card">
+                <div class="icon-wrapper">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                        <path
+                            d="M17 10.5V7c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1v10c0 .55.45 1 1 1h12c.55 0 1-.45 1-1v-3.5l4 4v-11l-4 4z" />
+                    </svg>
+                </div>
+                <h3>Video Editing</h3>
+                <p>Crafting compelling visual stories through professional video production and post-production.</p>
+                <ul class="service-list">
+                    <li>Promotional Videos</li>
+                    <li>Social Media Content</li>
+                    <li>Color Grading</li>
+                    <li>Visual Effects</li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Let's Connect</h2>
+        <div class="contact-container">
+
+            <form class="contact-form" id="contact-form">
+                <div class="form-group">
+                    <input type="text" id="name" name="name" required placeholder=" ">
+                    <label for="name">Your Name</label>
+                    <span class="focus-border"></span>
+                </div>
+
+                <div class="form-group">
+                    <input type="email" id="email" name="email" required placeholder=" ">
+                    <label for="email">Your Email</label>
+                    <span class="focus-border"></span>
+                </div>
+
+                <div class="form-group">
+                    <input type="text" id="subject" name="subject" required placeholder=" ">
+                    <label for="subject">Subject</label>
+                    <span class="focus-border"></span>
+                </div>
+
+                <div class="form-group">
+                    <textarea id="message" name="message" required placeholder=" "></textarea>
+                    <label for="message">Your Message</label>
+                    <span class="focus-border"></span>
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    <span>Send Message</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z" />
+                    </svg>
+                </button>
+            </form>
+
+            <div class="contact-info">
+                <a href="mailto:chedi03.tn@gmail.com" class="contact-link">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                        <path
+                            d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+                    </svg>
+                    <span>chedi03.tn@gmail.com</span>
+                </a>
+
+                <a href="https://wa.me/21629780931" class="contact-link" target="_blank">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                        <path
+                            d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+                    </svg>
+                    <span>+216 29 780 931</span>
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="social-links">
+            <a href="#" class="social-link" aria-label="LinkedIn">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                    <path
+                        d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+                </svg>
+            </a>
+            <a href="#" class="social-link" aria-label="GitHub">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                    <path
+                        d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" />
+                </svg>
+            </a>
+            <a href="https://www.facebook.com/cheedy.chetoui.94?mibextid=rS40aB7S9Ucbxw6v" class="social-link"
+                aria-label="Facebook" target="_blank">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                    <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                </svg>
+            </a>
+        </div>
+        <p>&copy; 2026 Chedi All rights reserved
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Crafted
+            with passion and code</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
